@@ -1,0 +1,21 @@
+CONTEXT - develop a E-commerce application that is similar to meesho in which multiple sellers will connect with our application. sellers will upload their collections from which customer will purchase through which we will get commission when the customers buy a products using our application 
+
+REQUIRMENTS - 1.login /registration page 
+              2.search bar
+              3.product images with size ,price ,and colors
+              4.Order tracking and order history
+              5.wish list and cart
+              6.Customer order detail: NAME , ADDRESS ,LOCATION ,CONTACT NUMBER 
+              7.payment methods : UPI , Phone pay , Cash on delivery 
+
+INSTRUCTION - create  separate seller dashboard 
+              maintain secure database  
+              secure customer login data
+              order management 
+              automatic commission calculation
+              Ensure that all buttons and feature work correctly
+                            
+STYLE/SCOPE -  use a modern premium E-commerce design inspired  by meesho , use simple and attractive features, mobile friendly interface easier for the customers to use , 
+              use pastel colors , Easy navigation 
+
+PURPOSE - to connect multiple sellers with customers to help sellers to increase their productivity and it also helps the developers to generate revenue through the application 

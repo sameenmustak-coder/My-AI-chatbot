@@ -1,0 +1,6 @@
+{
+  "name": "My AI Chatbot",
+  "description": "A clean, standalone frontend chatbot interface with local session chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
